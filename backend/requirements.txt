@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+httpx
+groq
+sentence-transformers
+numpy
+pydantic>=2.0
+postgrest
+supabase-auth
+realtime
+supabase-functions
